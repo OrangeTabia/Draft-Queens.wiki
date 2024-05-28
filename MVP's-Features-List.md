@@ -20,7 +20,6 @@ Draft Queens, a Draft Kings clone, is a sports betting website for people to bet
 ## 3. Watch List
 
 * Logged in users can add a game to their watch list. 
-* Logged in users can edit their watch list.
 * Logged in users can delete games from their watch list.
 * Logged in users can view all games added to their watch list. 
 
