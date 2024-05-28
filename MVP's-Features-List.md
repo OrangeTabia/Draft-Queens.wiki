@@ -40,17 +40,16 @@ Draft Queens, a Draft Kings clone, is a sports betting website for people to bet
 * All users (logged in or out) can view the landing page with all sports and upcoming games with stats available, but cannot place bets. 
 
 
+# BONUS: 
 
-BONUS: 
-
-## Parlays
+## 7. Parlays
 
 * Logged in users can create a parlay bet.
 * Logged in users can edit their parlays before the start of the earliest game in the parlay. 
 * Logged in users can delete their parlays before the start of the earliest game in the parlay. 
 * Logged in users can view all their past and present parlays. 
 
-## Groups
+## 8. Groups
 
 * Logged in users can create a group or join a group. 
 * Logged in users can edit a group if they are the creator.
