@@ -111,7 +111,7 @@
 ### Add a Friend
 
 * As a logged in user, I want to be able to add friends(only those who have an account) to my account.
-  * When I'm on the `/home/friends` page:
+  * When I'm on the `/friends` page:
     * I can click the Invite Friends button.
       * I can add a friend to my friends list by entering their email.
        * So that All my friends and I can split expenses fairly.
@@ -142,7 +142,7 @@
 ### Add Game to Watch List
 
 * As a logged in user, I want to be able to add a game to my watch list. 
-  * When I'm on the `/home` page:
+  * When I'm on the `/home`  or `sports/:sportId/games` pages:
     * I can click the "Add to Watch List" button next to a game. 
        * So that I can add the game to my watch list. 
 
