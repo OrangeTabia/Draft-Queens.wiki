@@ -142,7 +142,7 @@
 ### Add Game to Watch List
 
 * As a logged in user, I want to be able to add a game to my watch list. 
-  * When I'm on the `/home`  or `sports/:sportId/games` pages:
+  * When I'm on the or `sports/:sportId/games` pages:
     * I can click the "Add to Watch List" button next to a game. 
        * So that I can add the game to my watch list. 
 
