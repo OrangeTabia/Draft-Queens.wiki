@@ -37,7 +37,7 @@ Draft Queens, a Draft Kings clone, is a sports betting website for people to bet
 
 ## 6. Sports
 
-* All users (logged in OR logged out) can view the landing page with all sports and upcoming games with stats available, but cannot place bets. 
+* All users can view the landing page with all sports and upcoming games with stats available, but only logged in users can place bets.   
 
 
 
