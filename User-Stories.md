@@ -149,13 +149,13 @@
 ### Viewing Watch List 
 
 * As a logged in user, I want to be able to view my watchlist for games I may intend to place bets on. 
-  * When I'm on the `/watchlist page:
+  * When I'm on the `/watchlist` page:
     * I can view all games that I have placed on my watchlist.
 
 ### Delete Game from Watch List
 
 * As a logged in user, I want to be able to delete a game from my watch list. 
-  * When I'm on the `/watchlist page:
+  * When I'm on the `/watchlist` page:
     * I can click the "Delete" button next to a game.
        * So if I no longer have interest in placing a bet for that game, I can remove it from my watch list. 
 
