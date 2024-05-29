@@ -1,1 +1,1 @@
-Welcome to the Draft-Queens wiki!
+Welcome to the Draft Queens wiki!
