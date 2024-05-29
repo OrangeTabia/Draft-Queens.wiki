@@ -19,6 +19,7 @@
 | column name   | data type | details                          |
 |---------------|-----------|----------------------------------|
 | id            | integer   | not null, primary key            |
+| user_id       | integer   | not null, foreign key            |
 | name          | string    | string(100), not null            |
 | sport_type    | string    | string(50), not null             |
 | location      | string    | string(100), not null            |
@@ -32,6 +33,7 @@
 | column name   | data type | details                          |
 |---------------|-----------|----------------------------------|
 | id            | integer   | not null, primary key            |
+| user_id       | integer   | not null, foreign key            |
 | home_team_id  | integer   | not null, foreign key            |
 | away_team_id  | integer   | not null, foreign key            |
 | start_time    | datetime  | not null                         |
@@ -44,6 +46,7 @@
 | column name   | data type | details                          |
 |---------------|-----------|----------------------------------|
 | id            | integer   | not null, primary key            |
+| user_id       | integer   | not null, foreign key            |
 | game_id       | integer   | not null, foreign key            |
 | team_id       | integer   | not null, foreign key            |
 | type          | string    | string(50), not null             |
@@ -58,6 +61,7 @@
 | column name    | data type | details                          |
 |----------------|-----------|----------------------------------|
 | id             | integer   | not null, primary key            |
+| user_id        | integer   | not null, foreign key            |
 | game_id        | integer   | not null, foreign key            |
 | home_team_score| integer   | not null                         |
 | away_team_score| integer   | not null                         |
