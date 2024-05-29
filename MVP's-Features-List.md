@@ -2,57 +2,69 @@
 
 Draft Queens, a Draft Kings clone, is a sports betting website for people to bet on women's sports on either the moneyline, spread, or totals. 
 
+
 ## 1. New account creation, log in, log out, and guest/demo login
 
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like placing bets or adding friends/groups).
-* Logged in users are directed to their home page.
-* Logged out users can access the landing page which displays all the available games to bet on.
+* Users can sign up, log in, and log out as either a bookmaker or better, but not both. 
+* Users can use a demo log in to try the site as either a bookmaker or better, but not both. 
+* Users can't use certain features without logging in (like creating teams/games/bets or placing bets).
+* Logged in users are directed to their specified home page.
+* Logged out users can access the landing page which displays all the available games that day to bet on.
 
-## 2. Bets
 
-* Logged in users can place a bet.
-* Logged in users can edit their bets before the start of a game.
-* Logged in users can delete their bets.
-* Logged in users can view their past and present bets. 
+## 2. Teams
 
-## 3. Watch List
+* Logged in bookmakers can create a team.
+* Logged in bookmakers can edit a team's information.
+* Logged in bookmakers can delete a team.
+* Logged in bookmakers can view all the teams they had created.
 
-* Logged in users can add a game to their watch list. 
-* Logged in users can delete games from their watch list.
-* Logged in users can view all games added to their watch list. 
 
-## 4. Friends
-* Logged in users can add a friend to their friend list.
-* Logged in users can delete a friend from their friend list. 
-* Logged in users can view a list of their friends. 
+## 3. Games
 
-## 5. Comments
+* Logged in bookmakers can create a game.
+* Logged in bookmakers can edit a game.
+* Logged in bookmakers can delete a game.
+* Logged in bookmakers can view all the games they had created.
 
-* Logged in users can create a comment on a friend's bet. 
-* Logged in users can edit their own comment on a friend's bet.
-* Logged in users can delete their own comment on a friend's bet. 
-* Logged in users can view all comments on a friend's bet. 
 
-## 6. Sports
+## 4. Odds 
 
-* All users can view the landing page with all sports and upcoming games with stats available, but only logged in users can place bets.   
+* Logged in bookmakers can create odds for a game between two teams. 
+* Logged in bookmakers can edit the odds for a game between two games BEFORE the start of the game. 
+* Logged in bookmakers can delete an odds. 
+* Logged in bookmakers can view all odds they had created. 
 
+
+## 5. Game Results
+* Logged in bookmakers can create game results for a game. 
+* Logged in bookmakers can view all game results for games they have created. 
+ 
+
+## 6. Bets
+* Logged in betters can place a bet.
+* Logged in betters can edit a bet before the start of the game. 
+* Logged in betters can delete a bet before the start of the game.
+* Logged in betters can view a history of all their placed bets. 
+
+
+## 7. Sports
+
+* All users can view the landing page with all sports and upcoming games with stats available.   
 
 
 # BONUS: 
 
-## 7. Parlays
+## 8. Parlays
 
-* Logged in users can create a parlay bet.
-* Logged in users can edit their parlays before the start of the earliest game in the parlay. 
-* Logged in users can delete their parlays before the start of the earliest game in the parlay. 
-* Logged in users can view all their past and present parlays. 
+* Logged in betters can create a parlay bet.
+* Logged in betters can edit their parlays before the start of the earliest game in the parlay. 
+* Logged in betters can delete their parlays before the start of the earliest game in the parlay. 
+* Logged in betters can view all their past and present parlays. 
 
-## 8. Groups
+## 9. Groups
 
-* Logged in users can create a group or join a group. 
-* Logged in users can edit a group if they are the creator.
-* Logged in users can delete a group only if they are the creator. 
-* Logged in users can view everyone's current bets if they belong in that group. 
+* Logged in betters can create a group or join a group. 
+* Logged in betters can edit a group if they are the creator.
+* Logged in betters can delete a group only if they are the creator. 
+* Logged in betters can view everyone's current bets if they belong in that group. 
