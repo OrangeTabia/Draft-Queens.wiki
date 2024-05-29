@@ -1,13 +1,13 @@
 # (MVP) Minimal Viable Product List
 
-Draft Queens, a Draft Kings clone, is a sports betting website for people to bet on women's sports on either the moneyline, spread, or totals. 
+Draft Queens, a Draft Kings clone, is a sports betting website for bookkeepers to organize their teams, games, odds, and results. 
 
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
-* Users can sign up, log in, and log out as either a bookmaker or better, but not both. 
-* Users can use a demo log in to try the site as either a bookmaker or better, but not both. 
-* Users can't use certain features without logging in (like creating teams/games/bets or placing bets).
+* Users can sign up, log in, and log out. 
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (like creating teams/games/bets).
 * Logged in users are directed to their specified home page.
 * Logged out users can access the landing page which displays all the available games that day to bet on.
 
@@ -39,21 +39,20 @@ Draft Queens, a Draft Kings clone, is a sports betting website for people to bet
 ## 5. Game Results
 * Logged in bookmakers can create game results for a game. 
 * Logged in bookmakers can view all game results for games they have created. 
- 
-
-## 6. Bets
-* Logged in betters can place a bet.
-* Logged in betters can edit a bet before the start of the game. 
-* Logged in betters can delete a bet before the start of the game.
-* Logged in betters can view a history of all their placed bets. 
 
 
-## 7. Sports
+## 6. Sports
 
 * All users can view the landing page with all sports and upcoming games with stats available.   
 
 
 # BONUS: 
+
+## 7. Bets
+* Logged in betters can place a bet.
+* Logged in betters can edit a bet before the start of the game. 
+* Logged in betters can delete a bet before the start of the game.
+* Logged in betters can view a history of all their placed bets. 
 
 ## 8. Parlays
 
