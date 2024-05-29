@@ -1,6 +1,6 @@
 # (MVP) Minimal Viable Product List
 
-Draft Queens, a Draft Kings clone, is a sports betting website for bookkeepers to organize their teams, games, odds, and results. 
+Draft Queens, a Draft Kings clone, is a sports betting website for bookkeepers to organize their teams, games and produce the odds and results for games. 
 
 
 ## 1. New account creation, log in, log out, and guest/demo login
