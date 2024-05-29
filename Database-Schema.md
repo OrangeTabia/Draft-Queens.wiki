@@ -1,6 +1,6 @@
 ### Draft Queens Database Schema
 
-![Draft Queens Database Schema](https://github.com/OrangeTabia/Draft-Queens/assets/131227932/a99f52ba-b3ca-4757-8e9c-4c26d23d43dc)
+![Draft Queens Database Schema](https://github.com/OrangeTabia/Draft-Queens/assets/131227932/7fd2dba2-2a39-4ee6-807e-72adc4bd7611)
 
 ## `Users`
 
