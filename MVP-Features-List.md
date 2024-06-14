@@ -31,19 +31,14 @@ Draft Queens, a Draft Kings clone, is a sports betting website for bookkeepers t
 ## 4. Odds 
 
 * Logged in bookmakers can create odds for a game between two teams. 
-* Logged in bookmakers can edit the odds for a game between two games BEFORE the start of the game. 
-* Logged in bookmakers can delete an odds. 
+* Logged in bookmakers can edit the odds for a game between two teams BEFORE the start of the game by creating a new odd and deprecating the old one by changing the odd's status to 'closed'.
 * Logged in bookmakers can view all odds they had created. 
 
 
 ## 5. Game Results
 * Logged in bookmakers can create game results for a game. 
+* Logged in bookmakers can edit the results for a game.
 * Logged in bookmakers can view all game results for games they have created. 
-
-
-## 6. Sports
-
-* All users can view the landing page with all sports and upcoming games with stats available.   
 
 
 # BONUS: 
